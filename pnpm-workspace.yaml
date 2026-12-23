@@ -9,7 +9,7 @@ catalog:
   "@astryxdesign/core": ^0.7.24
   "@changesets/cli": ^3.2.0
   "@astryxdesign/theme-neutral": ^0.7.24
-  "@fastify/static": ^10.1.8
+  "@fastify/static": ^11.0.0
   "@modelcontextprotocol/fastify": ^2.0.1
   "@modelcontextprotocol/node": ^2.1.2
   "@modelcontextprotocol/server": ^2.5.0
