@@ -1,5 +1,11 @@
 # @ppb/web
 
+## 0.3.2
+
+### Patch Changes
+
+- @ppb/shared@0.3.2
+
 ## 0.3.1
 
 ### Patch Changes
