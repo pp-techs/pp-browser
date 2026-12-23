@@ -1,5 +1,11 @@
 # @ppb/desktop
 
+## 0.3.2
+
+### Patch Changes
+
+- 81214a7: Update the bundled libraries behind the local server, proxy forwarding, MCP server, and web UI. Existing profiles, proxies, and settings are unchanged.
+
 ## 0.3.1
 
 ### Patch Changes

@@ -4,6 +4,10 @@ All notable changes to pp-browser are documented here. Each section becomes a Gi
 
 <!-- `vp run version-packages` adds each release's section from its changesets; edit it in the Version Packages PR. -->
 
+## [0.3.2] — 2026-12-23
+
+Update the bundled libraries behind the local server, proxy forwarding, MCP server, and web UI. Existing profiles, proxies, and settings are unchanged.
+
 ## [0.3.1] — 2026-11-09
 
 Adding several proxies that share a gateway host:port but differ in credentials (rotating pools, per-session or per-country logins) no longer fails with "name is already taken": each line now gets the next free default name (`host-port`, `host-port-2`, …) when importing or adding without a name.

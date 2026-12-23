@@ -1,5 +1,13 @@
 # @ppb/server
 
+## 0.3.2
+
+### Patch Changes
+
+- @ppb/core@0.3.2
+  - @ppb/mcp@0.3.2
+  - @ppb/shared@0.3.2
+
 ## 0.3.1
 
 ### Patch Changes
